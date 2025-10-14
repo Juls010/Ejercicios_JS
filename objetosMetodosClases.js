@@ -81,10 +81,6 @@ export default Rectangle;
 const rectangle = new Rectangle(5, 10);
 console.log('Area: ', rectangle.calculateArea());
 
-
-
-
-
 /* Ejercicio 6: Herencia de Clases
 Extiende la clase Rectangle para crear una clase 
 Square que también tenga un método para calcular el área, pero en este caso, 
@@ -93,15 +89,13 @@ Crea una instancia de Square y muestra su área. */
 
 // hecho en la clase Rectangule.js
 
-
-
 /* Ejercicio 7: Métodos Getters
 Modifica la clase Product creada anteriormente para 
 incluir un método getter llamado totalPrice que calcule el precio 
 total (precio * cantidad). Luego, crea una 
 instancia de Product y muestra su precio total. */
 
-
+// Hecho en la clase Products
 
 
 
@@ -111,11 +105,15 @@ modificar la cantidad del producto.
 Luego, utiliza el setter para cambiar la cantidad de una instancia 
 y muestra el precio total actualizado. */
 
+// Hecho en la clase de Product1
+
 /* Ejercicio 9: Uso de "this" en Clases:
 Crea una clase Person con propiedades name y age. 
 Agrega un método introduce que muestre un mensaje como 
 "Hola, soy [nombre] y tengo [edad] años". 
 Crea una instancia de Person y llama al método introduce. */
+
+// Hecho en la clase Person
 
 /* Ejercicio 10: Herencia con "this" en Clases:
 Extiende la clase Person para crear una clase Student. 
